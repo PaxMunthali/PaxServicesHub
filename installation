@@ -1,0 +1,10 @@
+npx create-expo-app@latest PaxServicesHub --template blank-typescript@sdk-54 
+
+npm install @react-navigation/native @react-navigation/native-stack @react-navigation/bottom-tabs
+
+npm install react-native-screens react-native-safe-area-context react-native-gesture-handler react-native-vector-icons
+
+npm install @react-navigation/native
+npm install @react-navigation/native-stack
+
+# Expo vector icons (already included)
